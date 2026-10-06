@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "sno": 1,
+    "name": "Jane Doe",
+    "firstName": "Jane",
+    "email": "jane.doe@example.com",
+    "title": "HR Manager",
+    "company": "Example Corp",
+    "status": "pending"
+  },
+  {
+    "id": 2,
+    "sno": 2,
+    "name": "John Smith",
+    "firstName": "John",
+    "email": "john.smith@example.com",
+    "title": "Talent Acquisition Lead",
+    "company": "Acme Inc",
+    "status": "pending"
+  }
+]
